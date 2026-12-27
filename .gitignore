@@ -50,3 +50,7 @@ app.*.map.json
 # Patrol
 **/test_bundle.dart
 .patrol.env
+
+# Local test client credentials (never commit)
+.env.local
+scripts/config/*.local.json
